@@ -1,0 +1,48 @@
+post_list:
+  "
+    Post List
+  "
+my_drafts_list:
+  "
+    My drafts
+  "
+my_posts_list:
+  "
+    My posts
+  "
+no_posts_yet:
+  "
+    No posts yet
+  "
+posts_to_approve:
+  "
+  Posts to approve
+  "
+posts_in_check:
+  "
+    Posts in check
+  "
+create_post:
+  "
+    Create post
+  "
+post:
+  "Post"
+users:
+  "
+  Users
+  "
+search:
+  "Search"
+login:
+  "Log In"
+logout:
+  "Log Out"
+register:
+  "Register"
+welcome:
+  "Welcome, "
+my_blog:
+  "My Blog"
+my_profile:
+  'My profile'

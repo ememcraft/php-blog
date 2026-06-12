@@ -1,0 +1,1 @@
+{"virtualbox":{"/srv/website":{"owner":"www-data","guestpath":"/srv/website","hostpath":"D:/JuniorBackendProjects/blog","disabled":false,"__vagrantfile":true}}}

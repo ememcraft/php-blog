@@ -1,0 +1,48 @@
+post_list:
+  "
+    Список постів
+  "
+my_drafts_list:
+  "
+    Мої чернетки
+  "
+my_posts_list:
+  "
+    Мої пости
+  "
+no_posts_yet:
+  "
+    Поки немає постів
+  "
+posts_to_approve:
+  "
+    Не підтверджені пости
+  "
+posts_in_check:
+  "
+    Пости на перевірці
+  "
+create_post:
+  "
+    Створити пост
+  "
+post:
+  "Пост"
+users:
+  "
+  Користувачі
+  "
+search:
+  "Пошук"
+login:
+  "Увійти"
+logout:
+  "Вийти"
+register:
+  "Зареєструватись"
+welcome:
+  "Вітаю, "
+my_blog:
+  "Мій Блог"
+my_profile:
+  'Мій профіль'

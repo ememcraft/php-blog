@@ -1,0 +1,42 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <div class="card">
+        <div class="card-header">
+            <h2>Draft List</h2>
+        </div>
+        <div class="card-body">
+            {% for post in posts %}
+                    <div class="card mt-3 shadow p-2 bg-white rounded">
+                        <div class="row no-gutters" >
+                            <div class="col-lg-12" style="max-height: 180px;">
+                                <div class="post-list-card-body card-body " >
+                                    <h3 class="post-list-title card-title">{{ post.postTitle }}</h3>
+                                    <p class="date"><small class="text-muted">{{post.postCreatedDate|date('H:i d M Y')}}, @{{ post.postAuthor }}, X comments</small></p>
+                                    <div class="post-list-footer text-right"><a class="btn btn-primary" href="{{ path('app_post_show', {'postId': post.getPostId()}) }}"><i class="fa-regular fa-eye"></i> Read More</a>
+                                        {% if app.user %}
+                                            {% if post.getPostAuthor() == app.user.username %}
+                                                <a class="btn btn-warning" href="{{ path('app_post_edit', {'postId': post.getPostId()}) }}"><i class="fa-solid fa-pen-to-square"></i> edit</a>
+                                            {% endif %}
+                                        {% endif %}
+                                        {% if not post.postApprove or not post.postPublishedDate %}
+                                            <a class="btn btn-success" href="{{ path('app_post_publish', {'postId': post.getPostId(), 'post_author': app.User.username}) }}"><i class="fa-solid fa-upload"></i> publish</a>
+                                        {% endif %}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            {% else %}
+
+                <div class="alert alert-primary" role="alert">
+                    No drafts yet
+                </div>
+            {% endfor %}
+        </div>
+    </div>
+
+
+
+{% endblock %}
+
